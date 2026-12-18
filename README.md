@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Kiran Gogulamanda 👋
 
-<!--
-**KiranGogulamanda/KiranGogulamanda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI & Technical Product Leader | Amazon & Wells Fargo
 
-Here are some ideas to get you started:
+Product leader with 12+ years of experience building scalable, intelligent and customer-centric products across Wells Fargo, Amazon, AvidXchange, Phenom People and Genpact.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Career Highlights
+
+- 12+ years of Product Management experience
+- $700M+ in revenue impact
+- 6,000+ suppliers supported through payment digitization
+- 97% autonomous chatbot query resolution
+- 72% reduction in paper-check usage
+- Product expansion across five international marketplaces
+
+## 💡 Areas of Expertise
+
+- AI/ML & Agentic AI
+- Product Strategy & Leadership
+- Enterprise Platforms & FinTech
+- Conversational AI & Intelligent Automation
+- Personalization & Recommendation Systems
+- APIs, Cloud & Data Analytics
+
+## 🛠️ Product Portfolio
+
+- Agentic AI Banking Assistant
+- AI Recommendation Engine
+- Conversational AI & Intelligent Routing
+
+[Explore My Portfolio](https://github.com/KiranGogulamanda/Portfolio)
+
+## 🎯 My Product Management Philosophy
+
+**Identify → Define → Plan → Execute → Measure**
+
+Building products that solve meaningful customer problems and deliver measurable business outcomes.
+
+## 📫 Let's Connect
+
+📍 Charlotte, North Carolina, United States
+
